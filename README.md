@@ -6,10 +6,10 @@ I am a researcher at the **Synchrotron Light Research Institute (SLRI)** in Thai
 
 ### Featured Open-Source Projects
 
-* **[ThePrae (`SLRI-Tools/ThePrae`)](https://github.com)**  
+* **[ThePrae (`SLRI-Tools/ThePrae`)]([https://github.com](https://github.com/SLRI-Tools/ThePrae))**  
   A lightweight, high-throughput XAS data processing suite designed for synchrotron beamlines, featuring automated energy calibration (**SLRI-Cal**) and fast Linear Combination Fitting (**SLRI-LCF**).
 
-* **[PATS: Predict and Arrange Task Scheduling (`Anan-SLRI/PATS-Task-Scheduling`)](https://github.com)**  
+* **[PATS: Predict and Arrange Task Scheduling (`Anan-SLRI/PATS-Task-Scheduling`)]([https://github.com](https://github.com/Anan-SLRI/PATS-Task-Scheduling))**  
   A Python implementation and benchmarking suite for the **PATS** DAG scheduling algorithm, alongside standalone implementations of classic heuristics (**HEFT**, **PETS**, **Lookahead**, **CEFT**, and **PEFT**) and synthetic workflow generators.
 
 ---
